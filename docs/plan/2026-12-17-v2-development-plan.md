@@ -155,9 +155,15 @@ PowerShell 引擎完成（部署/开启/关闭/状态/检查/卸载）；mihomo 
 | 完整会话（手机连热点出 VPS） | ⬜ 待用户真机验收（V1 同流程已实测通过，V2 为参数化移植） |
 | VPS 端 wg0 配置 | ⬜ 用户已有 V1 的 VPS，可直接复用其 Peer（新增一个客户端 Peer 即可） |
 
-## 上传 GitHub 步骤（用户自行执行）
+## GitHub 发布记录
 
-1. 网页新建仓库（建议 `vps-hotspot-v2`，公开）；或本地 `git init` 后推送到空仓库；
-2. `git add .`（.gitignore 已挡掉 config.json/core/runtime/state/logs）；
-3. 提交并推送；`release\VPS-Hotspot-V2-v1.0.0.zip` 可在 Release 页面作为附件上传；
-4. 上传前务必先跑一遍任务 7 的密钥扫描。
+仓库：<https://github.com/ElainaKernelLab/windows-hotspot-vps-router>（公开，MIT）
+
+首次提交 `8feafe4` 已推送 `main`，共 23 个文件：源码（`src/`）、构建脚本（`scripts/make-release.ps1`）、
+wiki 与开发计划（`docs/`）、配置模板、README、LICENSE，以及发行包
+`release/VPS-Hotspot-V2-v1.0.0.zip`（202 KB，可直接下载解压）。
+
+不入库的内容：`dist/`（build.cmd 可完整重建）、`scripts/prefetch-core.ps1`（本机临时验证脚本）、
+以及 .gitignore 原有的 config.json / core/ / runtime/ / state/ / logs/。
+
+后续更新流程：改动 → `git add` → 提交 → `git push`；发行包变更时同步更新 README 的下载链接。
