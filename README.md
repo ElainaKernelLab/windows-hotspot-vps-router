@@ -12,6 +12,10 @@
 发行包：[`release/VPS-Hotspot-V2-v1.0.0.zip`](release/VPS-Hotspot-V2-v1.0.0.zip)（约 200 KB，解压即用）。
 包内不含 mihomo 核心，首次「一键部署」时自动下载（约 61 MB，支持断点续传）。
 
+> 若点开下载无反应：部分网络环境无法访问 `raw.githubusercontent.com`。
+> 改用仓库首页 **Code → Download ZIP**（走 `codeload.github.com`，通常可用），
+> 解压后在 `release\` 目录里取发行包。
+
 ## 快速开始
 
 1. 解压发行包，双击 `VPS-Hotspot-V2.exe`（需管理员权限）；
