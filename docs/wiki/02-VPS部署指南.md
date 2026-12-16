@@ -91,7 +91,7 @@ ufw allow 51820/udp
 
 ## 6. 验收方法（等 Windows 端配置好后）
 
-Windows 端「开启热点」成功后，手机连上热点访问：
+Windows 端点「开启」成功后，手机连上热点访问：
 
 - https://api.ipify.org —— 应显示 VPS 的公网 IP；
 - https://api.ip.sb/ip —— 第二确认；

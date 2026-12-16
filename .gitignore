@@ -26,5 +26,8 @@ Desktop.ini
 # build.cmd 的输出目录，可由源码完整重建
 dist/
 
+# 预览 harness 的构建输出与截图种子（仅开发期）
+src/gui/preview/bin/
+
 # 本机验证下载链路用的临时脚本（含作者本机路径）
 scripts/prefetch-core.ps1

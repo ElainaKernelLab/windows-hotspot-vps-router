@@ -24,8 +24,8 @@ if not exist "%DIST%" mkdir "%DIST%"
 "%CSC%" /nologo /target:winexe /platform:anycpu /optimize+ ^
   /win32manifest:app.manifest ^
   /win32icon:app.ico ^
-  /out:"%DIST%\VPS-Hotspot-V2.exe" ^
-  VpsHotspotV2.cs ^
+  /out:"%DIST%\VPS-Hotspot-V3.exe" ^
+  VpsHotspotV3.cs ^
   /r:System.dll /r:System.Drawing.dll /r:System.Windows.Forms.dll /r:System.Web.Extensions.dll
 
 if errorlevel 1 (
@@ -33,11 +33,11 @@ if errorlevel 1 (
   exit /b 1
 )
 
-copy /y "app.config" "%DIST%\VPS-Hotspot-V2.exe.config" >nul
+copy /y "app.config" "%DIST%\VPS-Hotspot-V3.exe.config" >nul
 
 if not exist "%DIST%\engine" mkdir "%DIST%\engine"
 copy /y "..\engine\vps-hotspot-engine.ps1" "%DIST%\engine\" >nul
 copy /y "..\..\config.example.json" "%DIST%\" >nul
 copy /y "README.txt" "%DIST%\" >nul
 
-echo Build OK: %DIST%\VPS-Hotspot-V2.exe
+echo Build OK: %DIST%\VPS-Hotspot-V3.exe

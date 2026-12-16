@@ -1,7 +1,7 @@
-﻿# 打包发行 zip：dist -> release\VPS-Hotspot-V2-v<Version>.zip
-# 用法：powershell -NoProfile -ExecutionPolicy Bypass -File scripts\make-release.ps1 [-Version 1.0.0]
+﻿# 打包发行 zip：dist -> release\VPS-Hotspot-V3-v<Version>.zip
+# 用法：powershell -NoProfile -ExecutionPolicy Bypass -File scripts\make-release.ps1 [-Version 3.0.0]
 param(
-    [string]$Version = '1.0.0',
+    [string]$Version = '3.0.0',
     [string]$Root = (Split-Path $PSScriptRoot -Parent)
 )
 
@@ -9,8 +9,8 @@ $ErrorActionPreference = 'Stop'
 $dist = Join-Path $Root 'dist'
 $releaseDir = Join-Path $Root 'release'
 
-if (-not (Test-Path -LiteralPath (Join-Path $dist 'VPS-Hotspot-V2.exe'))) {
-    throw 'dist 里没有 VPS-Hotspot-V2.exe。请先运行 src\gui\build.cmd。'
+if (-not (Test-Path -LiteralPath (Join-Path $dist 'VPS-Hotspot-V3.exe'))) {
+    throw 'dist 里没有 VPS-Hotspot-V3.exe。请先运行 src\gui\build.cmd。'
 }
 foreach ($forbidden in @('config.json', 'mihomo.yaml')) {
     if (Test-Path -LiteralPath (Join-Path $dist $forbidden)) {
@@ -22,7 +22,7 @@ if (Test-Path -LiteralPath (Join-Path $dist 'core\mihomo.exe')) {
 }
 
 New-Item -ItemType Directory -Force -Path $releaseDir | Out-Null
-$zip = Join-Path $releaseDir ("VPS-Hotspot-V2-v$Version.zip")
+$zip = Join-Path $releaseDir ("VPS-Hotspot-V3-v$Version.zip")
 if (Test-Path -LiteralPath $zip) {
     Remove-Item -LiteralPath $zip -Force
 }
@@ -30,7 +30,7 @@ if (Test-Path -LiteralPath $zip) {
 # 显式列出要打包的条目（不含 core/，也不含运行期产物）。
 # 用 Push-Location + 相对路径：PowerShell 5.1 的 Compress-Archive 对
 # FileInfo 数组会扁平化路径，只有相对路径列表能保留目录结构。
-$entries = @('VPS-Hotspot-V2.exe', 'VPS-Hotspot-V2.exe.config', 'config.example.json', 'README.txt', 'engine')
+$entries = @('VPS-Hotspot-V3.exe', 'VPS-Hotspot-V3.exe.config', 'config.example.json', 'README.txt', 'engine')
 Push-Location $dist
 try {
     Compress-Archive -Path $entries -DestinationPath $zip -CompressionLevel Optimal
