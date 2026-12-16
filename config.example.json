@@ -1,0 +1,39 @@
+{
+  "hotspot": {
+    "ssid": "",
+    "password": ""
+  },
+  "wireguard": {
+    "server": "",
+    "port": 51820,
+    "serverPublicKey": "",
+    "clientPrivateKey": "",
+    "clientAddress": "10.66.66.2/32",
+    "dns": ["1.1.1.1", "8.8.8.8"],
+    "mtu": 1420,
+    "keepalive": 25,
+    "interfaceName": ""
+  },
+  "egress": {
+    "expectedIpv4": "",
+    "probeUrl": "https://api.ipify.org"
+  },
+  "advanced": {
+    "hotspotGateway": "192.168.137.1",
+    "hotspotCidr": "192.168.137.0/24",
+    "tun": {
+      "address": "198.18.0.1/30",
+      "alias": "VPS-Hotspot-V2-TUN"
+    },
+    "ports": {
+      "mixed": 17898,
+      "dns": 15354
+    },
+    "coreVersion": "1.19.35",
+    "coreMirrors": [
+      "https://github.com/MetaCubeX/mihomo/releases/download/v{version}/mihomo-windows-amd64-v{version}.zip",
+      "https://gh-proxy.com/https://github.com/MetaCubeX/mihomo/releases/download/v{version}/mihomo-windows-amd64-v{version}.zip"
+    ],
+    "ipv6Hardening": true
+  }
+}
