@@ -27,6 +27,8 @@
 
 ## 文档
 
+**[文档总览](docs/wiki/README.md)** —— 阅读顺序、快速上手与验证状态。
+
 - [01 · 概览与架构](docs/wiki/01-概览与架构.md)
 - [02 · VPS 部署指南](docs/wiki/02-VPS部署指南.md)
 - [03 · Windows 使用指南](docs/wiki/03-Windows使用指南.md)
