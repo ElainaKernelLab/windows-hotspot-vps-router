@@ -852,7 +852,7 @@ namespace VpsHotspotV2
             var table = NewTable();
             table.RowCount = 12;
 
-            txtSsid = AddField(table, 0, "热点名称（SSID）", "手机连的 Wi-Fi 名字，如 MIKU_2233", false);
+            txtSsid = AddField(table, 0, "热点名称（SSID）", "手机连的 Wi-Fi 名字，如 MyHotspot", false);
             txtPassword = AddField(table, 1, "热点密码", "至少 8 位", true);
             chkShowPassword = AddShowCheck(table, 2, "显示热点密码", OnToggleShowPassword);
             txtServer = AddField(table, 3, "VPS 服务器地址", "WireGuard 入口，填 IPv4 或域名", false);
