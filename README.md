@@ -150,3 +150,7 @@ Then verify the phone's egress at https://api.ipify.org.
 Note: in session mode, all traffic of the host PC also goes through the VPS while active.
 
 Author: [ElainaKernelLab](https://github.com/ElainaKernelLab)
+
+<p align="center">
+  <img src="docs/meme.jpg" width="300" alt="六格动漫表情图，每格配一句中文吐槽字幕">
+</p>
