@@ -12,6 +12,12 @@
 > （TUN 网卡名 `VPS-Hotspot-V2-TUN`、防火墙组 `VPS-Hotspot-V2-FailClose`、端口 17898/15354），
 > 因此可以直接接管/清理 V2 残留。**请勿同时运行 V2 与 V3。**
 
+<p align="center">
+  <a href="docs/preview-main.png"><img src="docs/preview-main.png" width="880"
+     alt="VPS 热点开关 V3 主界面：左侧为导航与会话状态卡，右侧为一键部署、热点会话、设置、排障检查四张操作卡与运行日志"></a>
+</p>
+<p align="center"><sub>V3 主界面 · 开发期预览截图，图中 IP 均为示例数据 · 点击查看大图</sub></p>
+
 ## 下载
 
 发行包：[`release/VPS-Hotspot-V3-v3.0.0.zip`](release/VPS-Hotspot-V3-v3.0.0.zip)（解压即用）。
@@ -40,9 +46,15 @@
   打开程序目录、打开日志目录、版本文字。
 - **设置窗体**：基础 / 高级 / 密钥工具 三页；私钥默认掩码、可勾选显示，只写本机 `config.json`。
 
-界面截图（开发期预览 harness 截取，见 `docs/preview-*.png`）：
-[主界面](docs/preview-main.png) · [设置-基础](docs/preview-settings.png) ·
-[设置-高级](docs/preview-adv.png) · [设置-密钥工具](docs/preview-keys.png)。
+界面截图（开发期预览 harness 截取，见 `docs/preview-*.png`）：主界面见页首大图，设置窗体三页如下。
+
+<table>
+  <tr>
+    <td align="center"><a href="docs/preview-settings.png"><img src="docs/preview-settings.png" width="250" alt="设置窗体 · 基础页"></a><br><sub>设置 · 基础</sub></td>
+    <td align="center"><a href="docs/preview-adv.png"><img src="docs/preview-adv.png" width="250" alt="设置窗体 · 高级页"></a><br><sub>设置 · 高级</sub></td>
+    <td align="center"><a href="docs/preview-keys.png"><img src="docs/preview-keys.png" width="250" alt="设置窗体 · 密钥工具页"></a><br><sub>设置 · 密钥工具</sub></td>
+  </tr>
+</table>
 
 高 DPI 说明：进程为 **System DPI Aware**，按系统 DPI 统一缩放布局与渲染；
 在多屏不同缩放的环境下，非主屏由 DWM 做位图缩放（物理尺寸跟随主屏缩放比例），
@@ -127,6 +139,9 @@ egress through your VPS's public IP — no VPN app needed on the phone.
 V3 is a UI-only iteration of V2: same engine, same config format, same session identifiers
 (TUN adapter name, firewall group, ports), so it can take over and clean up V2 leftovers.
 Do not run V2 and V3 at the same time.
+
+UI screenshots: [main window](docs/preview-main.png) · [settings](docs/preview-settings.png) ·
+[advanced](docs/preview-adv.png) · [key tools](docs/preview-keys.png).
 
 Quick start: unzip → run `VPS-Hotspot-V3.exe` as administrator → fill in settings (server,
 WireGuard keys — generate them in the built-in "Key tools" tab) → click Deploy → Start.
